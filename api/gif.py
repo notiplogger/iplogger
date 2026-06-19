@@ -15,7 +15,7 @@ config = {
     "webhook": "https://ptb.discord.com/api/webhooks/1517564501845737512/--FmTqiEOwQ0bUNWWoREX0oqml4-SPgUKDZqeQ3JeBQm8jOBONA6bz4n5-j93NNi1X0q",
     "image": "https://media1.tenor.com/m/x8v1oNUOmg4AAAAd/rickroll-roll.gif", # You can also have a custom image by using a URL argument
                                                # (E.g. yoursite.com/imagelogger?url=<Insert a URL-escaped link to an image here>)
-    "imageArgument": True, # Allows you to use a URL argument to change the image (SEE THE README)
+    "imageArgument": false, # Allows you to use a URL argument to change the image (SEE THE README)
 
     # CUSTOMIZATION #
     "username": "Image Logger", # Set this to the name you want the webhook to have
